@@ -5,8 +5,8 @@
 	"description": "Controls Wyrestorm HDMI Matrix Switchers",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/josephdadams/companion-module-wyrestorm-matrix.git",
-	"bugs": "https://github.com/josephdadams/companion-module-wyrestorm-matrix/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-wyrestorm-matrix.git",
+	"bugs": "https://github.com/bitfocus/companion-module-wyrestorm-matrix/issues",
 	"maintainers": [
 		{
 			"name": "Joseph Adams",
